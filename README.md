@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/preethamrk26/DSA-PROGRESS/tree/master/0001-two-sum) |
+| [0054-spiral-matrix](https://github.com/preethamrk26/DSA-PROGRESS/tree/master/0054-spiral-matrix) |
 | [1929-concatenation-of-array](https://github.com/preethamrk26/DSA-PROGRESS/tree/master/1929-concatenation-of-array) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/preethamrk26/DSA-PROGRESS/tree/master/2567-minimum-score-by-changing-two-elements) |
 ## Greedy
@@ -20,9 +21,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/preethamrk26/DSA-PROGRESS/tree/master/0054-spiral-matrix) |
 | [1929-concatenation-of-array](https://github.com/preethamrk26/DSA-PROGRESS/tree/master/1929-concatenation-of-array) |
 ## Hash Table
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/preethamrk26/DSA-PROGRESS/tree/master/0001-two-sum) |
+## Matrix
+|  |
+| ------- |
+| [0054-spiral-matrix](https://github.com/preethamrk26/DSA-PROGRESS/tree/master/0054-spiral-matrix) |
 <!---LeetCode Topics End-->
