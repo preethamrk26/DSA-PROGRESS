@@ -1,0 +1,12 @@
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+      String str = "rathinam";
+      str = str.replace ('i','y');
+      str = str.toUpperCase();
+      for (int i =0; i < str.length(); i++){
+      System.out.println(str.charAt(i));
+      }
+    }
+}
